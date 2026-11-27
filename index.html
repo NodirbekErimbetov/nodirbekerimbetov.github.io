@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globio — Flags & Capitals Quiz</title>
+<meta name="description" content="Globio is a geography quiz game: learn flags, capitals and countries on a 3D globe. 193 countries, 9 languages.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<style>
+  :root { --gold:#FFC84A; --text:#fff; --muted:#C4C6EC; --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    color:var(--text); min-height:100vh;
+    background:
+      radial-gradient(600px 400px at 10% 0%, rgba(59,108,255,.45), transparent 70%),
+      radial-gradient(600px 500px at 100% 100%, rgba(138,60,255,.45), transparent 70%),
+      linear-gradient(160deg, #0B0E2B, #1E1450);
+    background-attachment: fixed;
+  }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 22px 40px; text-align:center; }
+  .globe {
+    width:120px; height:120px; margin:0 auto 22px; border-radius:50%;
+    display:grid; place-items:center; font-size:84px;
+    background:radial-gradient(circle at 35% 30%, rgba(120,170,255,.55), rgba(70,40,160,.35) 70%);
+    box-shadow:0 0 60px rgba(90,140,255,.45);
+  }
+  h1 { font-size:52px; font-weight:900; letter-spacing:-1px; }
+  .tag { margin-top:10px; font-size:24px; font-weight:800; }
+  .tag span { color:var(--gold); }
+  .sub { margin-top:12px; color:var(--muted); font-size:17px; line-height:1.5; }
+  .btn {
+    display:inline-flex; align-items:center; gap:10px; margin-top:28px;
+    padding:15px 30px; border-radius:999px; text-decoration:none;
+    background:linear-gradient(180deg, #FFE08A, var(--gold) 55%, #E89B1A);
+    color:#1A1240; font-weight:900; font-size:18px;
+    box-shadow:0 6px 0 #9A5A0A, 0 12px 30px rgba(255,180,60,.3);
+  }
+  .btn:active { transform:translateY(4px); box-shadow:0 2px 0 #9A5A0A; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin-top:48px; text-align:left; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:18px; }
+  .card .e { font-size:30px; }
+  .card h3 { margin-top:8px; font-size:18px; }
+  .card p { margin-top:6px; color:var(--muted); font-size:15px; line-height:1.45; }
+  footer { margin-top:48px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; line-height:1.9; }
+  footer a { color:var(--text); }
+  @media (max-width:480px) { h1 { font-size:42px; } .tag { font-size:20px; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="globe">🌍</div>
+  <h1>Globio</h1>
+  <p class="tag">Flags, capitals &amp; countries <span>on the globe</span></p>
+  <p class="sub">A geography quiz game with a 3D globe you can spin.<br>193 countries · 5 continents · 9 languages</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.attezkor.uz">▶ Get it on Google Play</a>
+
+  <section class="grid">
+    <div class="card"><div class="e">🏳️</div><h3>Flags</h3><p>Recognise the flag of every country in the world.</p></div>
+    <div class="card"><div class="e">🏛️</div><h3>Capitals</h3><p>Learn the capital city of each country, continent by continent.</p></div>
+    <div class="card"><div class="e">📍</div><h3>On the map</h3><p>Find every country on a 3D globe you can spin and zoom.</p></div>
+    <div class="card"><div class="e">👑</div><h3>Empire mode</h3><p>Answer correctly to conquer new countries every day.</p></div>
+  </section>
+
+  <footer>
+    <a href="https://nodirbekerimbetov.github.io/privacy_policy/">Privacy policy</a><br>
+    Contact: <a href="mailto:avtotesttezkor@gmail.com">avtotesttezkor@gmail.com</a><br>
+    © 2026 Globio
+  </footer>
+</main>
+</body>
+</html>
